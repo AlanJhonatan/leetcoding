@@ -1,4 +1,4 @@
-use std::{collections::HashMap, iter::Map};
+use std::collections::HashMap;
 
 // fn check_anagram(a: &String, b: &String) -> bool {
 //     let mut freq = [0; 26];
@@ -36,8 +36,6 @@ fn group_anagrams(strs: Vec<String>) -> Vec<Vec<String>> {
     
     map.into_values().collect()
 }
-
-// println!("{:#?}", map);
 
 fn main() {
     let strs: Vec<String> = vec!["act", "pots","tops","cat","stop","hat"]
